@@ -1,0 +1,10 @@
+((*analysis of student knowledge*))
+
+((*Masalaning qo`yilishi *))
+dastur o`quvchi yoki oliy o`quv yurtlariga imtihon topshiruvchi(Abiturient)lar uchun samarali, oson qo`llaniladigan proyekt((**))
+
+Loyihaning asosiy foydalanuvchilari\n
+   * Foydalanuvchi
+Loyihaga qo`yiladigan talablar
+   Foydalanuvchi uchun
+   talab 1. 

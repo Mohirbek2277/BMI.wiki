@@ -1,0 +1,1 @@
+Talablarni ishlab chiqish

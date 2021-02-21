@@ -1,0 +1,1 @@
+Bu bosqichda loyihani umumiy loyihalashtirish. Umumiy dizaynni XMind dasturidan foydalaniladi va UML Use case diagrammasidan foydalaniladi.

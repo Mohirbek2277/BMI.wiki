@@ -13,4 +13,9 @@ mujassamlashtiradi.
 yoki usullari mavjud bo'lib, bularni asosini o'quvchining bilimini pedagogik 
 taxlil qilish usullarini yanada kengroq usul, metodlardan foydalanish 
 imkoniyatlarini izlash, yangiliklar yaratish tashkil etadi.
+
+## Masalaning qo'yilishi
+
+
+***
     
